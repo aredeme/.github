@@ -1,17 +1,11 @@
-# Arede.Me
+# a.rede · Histórico e continuidade / History and continuity
 
-**Governed software foundations for organizations.**
+A referência atual da engenharia da a.rede é **[github.com/arede-br](https://github.com/arede-br)**.
 
-Arede.Me combines method, software, infrastructure and operations to create secure, reproducible systems for real organizations.
+Esta organização preserva trabalhos anteriores e referências ainda em uso. Os projetos existentes mantêm seus endereços, históricos e condições de licença.
 
-## What we build
+---
 
-- Identity and access foundations
-- Infrastructure, security and recovery
-- Integrations and governed automation
-- Reusable platform components
-- Tenant products such as Ampli.Me
-- Documentation and delivery workflows
+The current home of a.rede engineering is **[github.com/arede-br](https://github.com/arede-br)**.
 
-🌐 [arede.me](https://arede.me)  
-✉️ dev@arede.me
+This organization preserves earlier work and references still in use. Existing projects retain their addresses, histories and licensing terms.
